@@ -50,7 +50,9 @@
   - SEP0005: Flare longitude is changed from 184 (Hinode flare catalog) to 197 (SOLAR MONITOR).
   - SEP0011: STIX flare class is updated to M5 for FLARE0001.
   - SEP0031: Flare is replaced with a STIX flare with class M2.
-  - SEP0032, SEP0034, SEP0035: Flare parameters are changed from GOES to STIX values as these flares are partly behind the limb and are better observed by STIX.
+  - SEP0032: Flare parameters are changed from GOES to STIX values as flare is partly behind the limb and better observed by STIX.
+  - SEP0034: Flare parameters are changed from GOES to STIX values as flare is partly behind the limb and better observed by STIX.
+  - SEP0035: Flare parameters are changed from GOES to STIX values as flare is partly behind the limb and better observed by STIX.
   - SEP0039: Flare is removed. No suitable flare candidate is identified.
   - SEP0043: Flare_IDX and CME_IDX removed.
   - SEP0043: Flare is removed. No suitable flare candidate is identified.
