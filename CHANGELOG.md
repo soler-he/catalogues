@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.0 (2026-11-30)
+## v1.0 (2026-12-04)
 
 ### Flare catalogue
 
