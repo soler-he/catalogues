@@ -5,7 +5,7 @@
 ### Flare catalogue
 
 - STIX flares ≥ M5 were checked manually due to errors in the operational STIX flare list that was used to compute the SOLER Flare Catalogue. STIX flares were often duplicated due to introduction of the attenuator during strong events. These events were merged into single events, and the event parameters were updated. The associations between STIX and GOES flares were also manually revised resulting in further events being merged if they were observed by both spacecraft. As a result, the number of SOLER flares has changed since the first version release, while the covered time interval in solar cycle 25 remained the same. The flare indices and associations with CMEs and SEP events have been updated accordingly.
-- The presence of metric type II radio bursts associated with each event has been added and includes 4 four new columns:
+- The presence of metric type II radio bursts associated with each event has been added and includes four new columns:
   - `Decametric Type II Burst Start Time (UT) (HH:MM)`
   - `Decametric Type II Burst End Time (UT) (HH:MM)`
   - `Decametric type II burst frequency range (MHz)`
@@ -31,7 +31,7 @@
 ### CME catalogue
 
 - Two new columns were introduced that contain the flare class of associated flare observed with both GOES and STIX, respectively. For flares weaker than M5, the flare class is also listed for events ≥ C1, even though the corresponding flare is not included in the flare catalogue. For those flares fully or partially occulted, resulting in no X-ray flare or a flare strength < C1, a notation, `o`, has been included instead of the flare class to notify this. In cases where the flare association with the SOLER CME was unclear, the notation `u` is used instead of the flare class. The CME associations with flares for both GOES and STIX flares were initially performed automatically, however,  a manual check has been performed and missed events, as well as occulted events, have been added manually.
-- The presence of metric type II radio bursts associated with each event has been added and includes 4 four new columns:
+- The presence of metric type II radio bursts associated with each event has been added and includes four new columns:
   - `Decametric Type II Burst Start Time (UT) (HH:MM)`
   - `Decametric Type II Burst End Time (UT) (HH:MM)`
   - `Decametric type II burst frequency range (MHz)`
