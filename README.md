@@ -23,6 +23,9 @@ This catalogue contains multi-spacecraft solar energetic particle (SEP) events, 
 - [`SOLER_SEP_catalogue.csv`](https://github.com/soler-he/catalogues/blob/main/SOLER_SEP_catalogue.csv)
 
 
+## Changelog
+Refer to [CHANGELOG.md](https://github.com/soler-he/catalogues/blob/main/CHANGELOG.md) for changes to the catalogues.
+
 ## Citing
 To cite these catalogues, please obtain the citation from the corresponding [Zenodo entry](https://doi.org/10.5281/zenodo.21370766), where you can generate different citation styles on the bottom right of the page.
 
